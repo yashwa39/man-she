@@ -1,0 +1,6 @@
+{
+  "name": "A Garden in Full Bloom — For Manshi Didi",
+  "description": "A cinematic golden-hour 3D cherry blossom birthday tribute where a mage casts a blooming garden spell with dramatic shadows, sweeping camera work, ambient chimes, and an expandable birthday letter for Manshi Didi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
