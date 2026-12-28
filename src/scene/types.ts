@@ -15,7 +15,7 @@ export interface BirthdayLetter {
 }
 
 export const MAGE_IMAGE_PATH =
-  '/assets/aistudio/WhatsApp_Image_2026-12-27_at_21.50.31_5d74964b.jpeg';
+  `${import.meta.env.BASE_URL}assets/aistudio/WhatsApp_Image_2026-12-27_at_21.50.31_5d74964b.jpeg`;
 
 export const TIMELINE_DURATION = 16.5;
 
